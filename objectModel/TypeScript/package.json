@@ -17,9 +17,9 @@
     "@types/jest": "^26.0.14",
     "babelify": "^10.0.0",
     "eslint": "^7.21.0",
-    "jest": "^26.6.3",
+    "jest": "^30.4.2",
     "jest-junit": "^6.4.0",
-    "ts-jest": "^26.4.0",
+    "ts-jest": "^29.4.11",
     "ts-stopwatch": "0.0.4",
     "typescript": "^4.0.3"
   },
