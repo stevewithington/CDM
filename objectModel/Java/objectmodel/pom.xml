@@ -14,17 +14,17 @@
   <properties>
     <apache.checkstyle.version>3.1.0</apache.checkstyle.version>
     <apache.compiler.version>3.8.1</apache.compiler.version>
-    <apache.commons.version>3.9</apache.commons.version>
-    <apache.commonio.version>2.7</apache.commonio.version>
+    <apache.commons.version>3.18.0</apache.commons.version>
+    <apache.commonio.version>2.14.0</apache.commonio.version>
     <apache.httpcomponents.version>4.5.13</apache.httpcomponents.version>
     <apache.surefire.version>2.14</apache.surefire.version>
     <apache.commons-codec.version>1.15</apache.commons-codec.version>
-    <fasterxml.jackson.version>2.12.1</fasterxml.jackson.version>
+    <fasterxml.jackson.version>2.18.6</fasterxml.jackson.version>
     <java.version>8</java.version>
     <microsoft.msal4j.version>1.11.0</microsoft.msal4j.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <skycreamer.jsonassert.version>1.5.0</skycreamer.jsonassert.version>
-    <testng.testng.version>6.14.3</testng.testng.version>
+    <testng.testng.version>7.5.1</testng.testng.version>
   </properties>
 
   <name>com.microsoft.commondatamodel:objectmodel</name>
